@@ -95,7 +95,7 @@ Me explica o conceito de [ex: API, laço de repetição, herança].
 ```
 
 **🧭 Caminho AI Builder**
-
+| [Análise de vulnerabilidades](https://github.com/lindseykyoto08-dev/dio-agent/blob/main/skills/vulnerability-analysis/SKILL.md) | Identifica vulnerabilidades, avalia riscos e recomenda correções | "Analise esta aplicação em busca de SQL Injection." |
 ```
 Quero escolher meu próximo passo na Carreira AI Builder.
 - O que quero construir com IA: [ex: um produto para o meu negócio, um software, agentes que automatizam processos, ainda não sei]
@@ -115,16 +115,20 @@ O DIO Agent evolui com o tempo. Se você usou Git, rode `git pull` no terminal, 
 
 ```
 dio-agent/
-├── README.md                Este guia
-├── AGENTS.md                Definição do agente (lida pelo harness)
-├── CLAUDE.md                Atalho para o Claude Code
+├── README.md
+├── AGENTS.md
+├── CLAUDE.md
 ├── agent/
-│   ├── persona.md           A personalidade e o tom do agente
-│   └── knowledge/           O que o agente sabe sobre a DIO
-├── skills/                  Uma pasta por skill, cada uma com o seu SKILL.md
+│   ├── persona.md
+│   └── knowledge/
+│       ├── dio-platform.md
+│       ├── learning-experiences.md
+│       └── security-basics.md
+├── skills/
+│   └── vulnerability-analysis/
+│       ├── SKILL.md
+│       └── README.md
 └── docs/
-    ├── glossary.md          Glossário de termos
-    └── youcom-mcp.md        Como conectar a busca do You.com
 ```
 
 ---
@@ -137,6 +141,8 @@ Tem uma ideia de skill? Veja [como criar uma skill](skills/README.md) e abra um 
 
 ## 💬 Sobre este projeto
 
-O DIO Agent foi criado para acompanhar você nos Bootcamps e Formações da DIO. A ideia é simples: aprender na era da IA fica mais fácil quando você tem um mentor disponível a qualquer hora.
+O DIO Agent foi criado para acompanhar estudantes nos Bootcamps e Formações da DIO. Nesta versão, o projeto foi especializado em cibersegurança, com a criação da skill vulnerability-analysis e de uma base de conhecimento sobre fundamentos de segurança da informação.
+
+O GuardiAI auxilia na identificação de vulnerabilidades, avaliação de riscos e recomendações de correção, priorizando ambientes próprios ou autorizados.
 
 Bons estudos, e vem com a gente. 🚀
