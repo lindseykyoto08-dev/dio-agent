@@ -95,7 +95,8 @@ Me explica o conceito de [ex: API, laço de repetição, herança].
 ```
 
 **🧭 Caminho AI Builder**
-| [Análise de vulnerabilidades](https://github.com/lindseykyoto08-dev/dio-agent/blob/main/skills/vulnerability-analysis/SKILL.md) | Identifica vulnerabilidades, avalia riscos e recomenda correções | "Analise esta aplicação em busca de SQL Injection." |
+
+| [Análise de vulnerabilidades](skills/vulnerability-analysis/SKILL.md) | Identifica vulnerabilidades, avalia riscos e recomenda correções | "Analise esta aplicação em busca de SQL Injection." |
 ```
 Quero escolher meu próximo passo na Carreira AI Builder.
 - O que quero construir com IA: [ex: um produto para o meu negócio, um software, agentes que automatizam processos, ainda não sei]
