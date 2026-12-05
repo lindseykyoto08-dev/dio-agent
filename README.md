@@ -57,7 +57,7 @@ Fale naturalmente, com as suas palavras. Nas primeiras vezes, vale usar um dos [
 | [Pesquisa na web](skills/web-search/SKILL.md) | Responde dúvidas atuais (versões, lançamentos, mercado) com fontes citadas | "Qual a versão estável do Node hoje?" |
 | [Revisão de portfólio](skills/portfolio-review/SKILL.md) | Dá feedback sobre o seu portfólio e GitHub antes de buscar vagas | "O que falta no meu GitHub para uma vaga júnior?" |
 | [Caminho AI Builder](skills/ai-builder-path/SKILL.md) | Ajuda você a escolher o próximo passo na Carreira AI Builder | "Qual Formação AI Builder combina comigo?" |
-
+| [Análise de vulnerabilidades](skills/vulnerability-analysis/SKILL.md) | Identifica vulnerabilidades, avalia riscos e recomenda correções | "Analise esta aplicação em busca de SQL Injection." |
 A pesquisa na web usa a busca do seu harness. Se ele não tiver busca própria, veja [como conectar o You.com](docs/youcom-mcp.md), que tem uma opção gratuita.
 
 ---
@@ -95,8 +95,7 @@ Me explica o conceito de [ex: API, laço de repetição, herança].
 ```
 
 **🧭 Caminho AI Builder**
-
-| [Análise de vulnerabilidades](skills/vulnerability-analysis/SKILL.md) | Identifica vulnerabilidades, avalia riscos e recomenda correções | "Analise esta aplicação em busca de SQL Injection." |
+| [Análise de vulnerabilidades](https://github.com/lindseykyoto08-dev/dio-agent/blob/main/skills/vulnerability-analysis/SKILL.md) | Identifica vulnerabilidades, avalia riscos e recomenda correções | "Analise esta aplicação em busca de SQL Injection." |
 ```
 Quero escolher meu próximo passo na Carreira AI Builder.
 - O que quero construir com IA: [ex: um produto para o meu negócio, um software, agentes que automatizam processos, ainda não sei]
